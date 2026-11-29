@@ -18,7 +18,7 @@ keywords:
   - "clínica dolor de garganta norte de Houston"
 ---
 
-Te despiertas y tragar saliva ya duele. En otoño, cuando empiezan las clases y regresan la gripe y los resfriados, esa molestia es de lo más común en nuestra sala de espera. Casi siempre la pregunta de fondo es la misma: ¿esto se quita solo o necesito antibiótico? La respuesta depende de quién lo está causando, un virus o la bacteria estreptococo del grupo A, y para saberlo con seguridad existe una prueba rápida que se hace con un hisopo y da el resultado en unos minutos.
+Te despiertas y tragar saliva ya duele. En otoño, cuando empiezan las clases y regresan la gripe y los resfriados, esa molestia es de lo más común en nuestra sala de espera. Casi siempre la pregunta de fondo es la misma: ¿esto se quita solo o necesito antibiótico? La respuesta depende de quién lo está causando, un virus o la bacteria estreptococo del grupo A, y para saberlo con seguridad existe una prueba rápida que se hace con un hisopo.
 
 ## Por qué no basta con abrir la boca frente al espejo
 

@@ -17,7 +17,7 @@ keywords:
   - "examen DOT sin cita norte de Houston"
 ---
 
-El examen físico DOT es la evaluación de salud que las normas federales exigen a quien maneja un vehículo comercial. Revisa vista, oído, presión arterial, orina e historial de salud. Si lo aprueba, recibe su certificado médico DOT en la misma visita. En Clínica Hispana Cruz 2 se hace sin cita y en español.
+El examen físico DOT es la evaluación de salud que las normas federales exigen a quien maneja un vehículo comercial. Revisa vista, oído, presión arterial, orina e historial de salud. Si lo aprueba, recibe su certificado médico DOT. En Clínica Hispana Cruz 2 se hace sin cita y en español.
 
 ## ¿Para qué sirve la famosa "tarjeta médica"?
 

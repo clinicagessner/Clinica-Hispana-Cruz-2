@@ -73,7 +73,7 @@ Results come back fast, and you get the explanation in your language with room t
 
 ## What does it cost without insurance?
 
-Insurance isn't required. Payment is direct, by cash, debit or credit card. Two fixed-price options:
+Insurance isn't required. Payment is direct, by cash, debit or credit card. Two packages:
 
 - **General Exam — $89:** general exam, urine test and a free consultation.
 - **General Blood Test + Vitamin B12 — $99:** a general blood test plus a vitamin B12 injection.

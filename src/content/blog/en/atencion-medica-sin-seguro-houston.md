@@ -2,7 +2,7 @@
 slug: "atencion-medica-sin-seguro-houston"
 title: "No Health Insurance in Houston? How to Get Care and Know the Price First"
 metaTitle: "No Insurance in Houston? Care Options and Clear Prices"
-description: "Three ways to get care without insurance in Houston: self-pay, Harris Health and the Marketplace. What to ask before you pay, plus fixed-price packages."
+description: "Three ways to get care without insurance in Houston: self-pay, Harris Health and the Marketplace. What to ask before you pay, plus medical packages."
 date: "2026-03-17"
 dateModified: "2026-10-04"
 author: "Clínica Hispana Cruz 2"
@@ -48,7 +48,7 @@ Asking about cost isn't rude. It's the easiest way to avoid a surprise bill. Bef
 
 When you call, have a short description of your symptom or paperwork ready, such as "school physical" or "blood sugar check." The more specific you are, the more precise the answer.
 
-## Fixed-price packages
+## Medical packages
 
 If you're paying out of pocket, packages help because they bundle several tests under one price. These are the ones on the current flyers:
 

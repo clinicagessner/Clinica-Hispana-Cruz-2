@@ -18,7 +18,7 @@ keywords:
   - "sore throat clinic north Houston"
 ---
 
-You wake up and even swallowing your own saliva hurts. In the fall, when school is back in session and flu and colds return, that complaint fills our waiting room. The real question behind it is almost always the same: will this go away on its own, or do I need an antibiotic? The answer depends on what's causing it, a virus or group A strep bacteria, and the way to know for sure is a rapid swab test that gives you a result in minutes.
+You wake up and even swallowing your own saliva hurts. In the fall, when school is back in session and flu and colds return, that complaint fills our waiting room. The real question behind it is almost always the same: will this go away on its own, or do I need an antibiotic? The answer depends on what's causing it, a virus or group A strep bacteria, and the way to know for sure is a rapid swab test.
 
 ## Why a look in the mirror isn't enough
 
@@ -53,7 +53,7 @@ The rapid strep test happens during your visit and needs no preparation:
 1. The medical team asks how long it has hurt and whether you have a fever, cough or runny nose, then checks your throat, tonsils and neck.
 2. You tilt your head back, open wide and let your tongue hang out so the tonsils are visible.
 3. A swab brushes the tonsils and the back of the throat for a few seconds. It may make you gag, but it doesn't hurt.
-4. The sample is processed at the clinic while you wait, and the result is ready in minutes.
+4. The sample is processed at the clinic while you wait, and the medical team explains the result.
 5. With the result in hand, the medical team walks you through what comes next.
 
 One practical tip: skip the mouthwash gargle right before you come in, so the sample is as reliable as possible.

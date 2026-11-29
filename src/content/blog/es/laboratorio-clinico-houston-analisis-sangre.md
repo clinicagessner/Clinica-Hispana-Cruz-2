@@ -73,7 +73,7 @@ Los resultados se entregan rápido y la explicación es en español, con tiempo 
 
 ## ¿Cuánto cuesta si no tengo seguro?
 
-No necesita seguro médico; el pago es directo con efectivo, tarjeta de débito o crédito. Algunas opciones con precio fijo:
+No necesita seguro médico; el pago es directo con efectivo, tarjeta de débito o crédito. Algunos paquetes:
 
 - **Examen General — $89:** examen general, examen de orina y consulta gratis.
 - **General de Sangre + Vitamina B12 — $99:** reúne el examen general de sangre y la aplicación de una inyección de B12.

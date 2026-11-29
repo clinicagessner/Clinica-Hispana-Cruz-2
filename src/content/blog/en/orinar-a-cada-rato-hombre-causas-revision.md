@@ -81,7 +81,7 @@ With that log, the medical team can quickly see whether the issue is how much ur
 
 The visit starts with questions: how long it's been happening, what your stream is like, how many times you get up at night, which medicines you take and whether diabetes or prostate problems run in your family. Then, based on what you share, the tests are chosen.
 
-- **Urine test.** It's processed at the clinic during your visit and shows signs of infection, blood or sugar in the urine. If there's an infection, treatment is prescribed at that same visit; the [urinary tract infections](/servicios/infecciones-urinarias) page explains how that service works.
+- **Urine test.** It's processed at the clinic during your visit and shows signs of infection, blood or sugar in the urine. If there's an infection, treatment is prescribed by e-prescription; the [urinary tract infections](/servicios/infecciones-urinarias) page explains how that service works.
 - **Blood glucose.** If your urine shows sugar or your symptoms point that way, glucose is measured and, depending on the case, hemoglobin A1C, with [blood tests](/servicios/examenes-sangre) drawn right here.
 - **PSA.** This is a protein made by the prostate and measured in the blood. The [men's health](/servicios/salud-hombre) page lists it along with the urine test and vital signs. A raised PSA can come from benign enlargement or an infection, so it's always read alongside your symptoms and age, and whether to run it is a decision made together with you.
 - **Ultrasound.** If the picture calls for it, an [ultrasound](/servicios/ultrasonido) may be ordered to look at the bladder or kidneys, with no needles and no radiation.

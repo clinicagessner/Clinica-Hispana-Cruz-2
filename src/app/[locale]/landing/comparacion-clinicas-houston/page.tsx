@@ -39,13 +39,13 @@ type Props = {
 
 const copy = {
   es: {
-    metaTitle: "Clínica Hispana en Houston | Atención el Mismo Día",
+    metaTitle: "Clínica Hispana en Houston | Atención Sin Cita",
     metaDescription:
       "Atención médica profesional 100% en español. Sin cita previa, walk-ins. Más de 500 reseñas 5★ en Google. Llame: (281) 789-0484",
     badgeReviews: (avg: number, total: number) => `${avg} con ${total}+ reseñas en Google`,
     heroTitle: "¿Busca una mejor opción de clínica hispana en Houston?",
     heroSubtitle:
-      "Atención médica profesional el mismo día, sin cita previa, sin seguro requerido. 100% en español, precios accesibles.",
+      "Atención médica profesional sin cita previa, sin seguro requerido. 100% en español, precios accesibles.",
     ctaCallPrefix: "Llamar",
     ctaDirections: "Cómo Llegar",
     heroFootnote: "Lunes a Domingo · 9:00 AM - 9:00 PM · Walk-ins bienvenidos",
@@ -54,13 +54,13 @@ const copy = {
       "Atención médica accesible para usted y su familia, sin las complicaciones de hospitales grandes.",
     differentiators: [
       { title: "Reseñas 5 estrellas", desc: "Cientos de pacientes hispanos satisfechos en Google." },
-      { title: "Sin cita previa", desc: "Llegue y reciba atención el mismo día." },
+      { title: "Sin cita previa", desc: "Llegue sin cita y le atendemos en español." },
       { title: "Lunes a Domingo", desc: "Horario extendido de 9:00 AM a 9:00 PM." },
       { title: "100% en español", desc: "Todo el personal habla su idioma." },
       { title: "Sin seguro requerido", desc: "Aceptamos pacientes con o sin cobertura." },
       { title: "Precios accesibles", desc: "Tarifas transparentes antes de atenderle." },
       { title: "Estacionamiento gratis", desc: "Amplio parking frente a la clínica." },
-      { title: "Laboratorio en sitio", desc: "Resultados el mismo día sin enviarle a otro lugar." },
+      { title: "Laboratorio en sitio", desc: "Análisis en la clínica, sin enviarle a otro lugar." },
     ],
     offeringsTitle: "Lo que ofrecemos",
     offeringsDesc: "Todo lo que necesita en una sola visita, sin complicaciones.",
@@ -72,7 +72,7 @@ const copy = {
       { label: "Idioma", value: "100% Español" },
       { label: "Examen I-693", value: "Civil Surgeon USCIS" },
       { label: "Estacionamiento", value: "Gratis y amplio" },
-      { label: "Laboratorio", value: "Resultados el mismo día" },
+      { label: "Laboratorio", value: "En la clínica" },
     ],
     reviewsLabel: (avg: number, total: number) => `${total}+ con ${avg}★`,
     servicesTitle: "Servicios principales",
@@ -105,11 +105,11 @@ const copy = {
       },
       {
         q: "¿Tienen laboratorio en la clínica?",
-        a: "Sí, contamos con laboratorio clínico en sitio. La mayoría de pruebas (glucosa, colesterol, A1C, tiroides, embarazo) tienen resultados el mismo día.",
+        a: "Sí, contamos con laboratorio clínico en sitio. La mayoría de pruebas (glucosa, colesterol, A1C, tiroides, embarazo) se procesan en la clínica.",
       },
       {
         q: "¿Realizan exámenes de inmigración I-693?",
-        a: "Sí. Contamos con Civil Surgeons certificados por USCIS para el examen médico I-693 requerido para la Green Card. Aviso: este servicio está temporalmente pausado hasta nuevo aviso.",
+        a: "Sí. Contamos con Civil Surgeons autorizados por USCIS para el examen médico I-693 requerido para la Green Card. Aviso: este servicio está temporalmente pausado hasta nuevo aviso.",
       },
       {
         q: "¿Dónde están ubicados?",
@@ -118,17 +118,17 @@ const copy = {
     ],
     finalCtaTitle: "Reciba atención médica hoy mismo",
     finalCtaDesc:
-      "Llame ahora o llegue directo a la clínica. Sin cita previa, atención el mismo día.",
+      "Llame ahora o llegue directo a la clínica. Sin cita previa, atención en español.",
     finalCtaBullets: ["Sin cita previa", "Sin necesidad de seguro", "100% en español"],
   },
   en: {
-    metaTitle: "Hispanic Clinic in Houston | Same-Day Care",
+    metaTitle: "Hispanic Clinic in Houston | Walk-In Care",
     metaDescription:
       "Professional medical care 100% in Spanish. Walk-ins welcome, no appointment needed. 500+ 5-star Google reviews. Call: (281) 789-0484",
     badgeReviews: (avg: number, total: number) => `${avg} with ${total}+ Google reviews`,
     heroTitle: "Looking for a better hispanic clinic option in Houston?",
     heroSubtitle:
-      "Same-day professional medical care, no appointment needed, no insurance required. 100% Spanish-speaking staff, affordable pricing.",
+      "Professional medical care with no appointment needed, no insurance required. 100% Spanish-speaking staff, affordable pricing.",
     ctaCallPrefix: "Call",
     ctaDirections: "Get Directions",
     heroFootnote: "Monday to Sunday · 9:00 AM - 9:00 PM · Walk-ins welcome",
@@ -137,13 +137,13 @@ const copy = {
       "Accessible medical care for you and your family, without the hassle of large hospitals.",
     differentiators: [
       { title: "5-star reviews", desc: "Hundreds of satisfied hispanic patients on Google." },
-      { title: "No appointment needed", desc: "Walk in and receive same-day care." },
+      { title: "No appointment needed", desc: "Walk in and get care in Spanish." },
       { title: "Open 7 days a week", desc: "Extended hours from 9:00 AM to 9:00 PM." },
       { title: "100% Spanish-speaking", desc: "Our entire team speaks your language." },
       { title: "No insurance required", desc: "We see patients without insurance, with affordable self-pay pricing." },
       { title: "Affordable pricing", desc: "Transparent rates shared before any service." },
       { title: "Free parking", desc: "Ample parking right in front of the clinic." },
-      { title: "On-site laboratory", desc: "Same-day results without sending you elsewhere." },
+      { title: "On-site laboratory", desc: "Lab work at the clinic, without sending you elsewhere." },
     ],
     offeringsTitle: "What we offer",
     offeringsDesc: "Everything you need in a single visit, without the hassle.",
@@ -155,7 +155,7 @@ const copy = {
       { label: "Language", value: "100% Spanish" },
       { label: "I-693 Exam", value: "USCIS Civil Surgeon" },
       { label: "Parking", value: "Free and ample" },
-      { label: "Laboratory", value: "Same-day results" },
+      { label: "Laboratory", value: "At the clinic" },
     ],
     reviewsLabel: (avg: number, total: number) => `${total}+ with ${avg}★`,
     servicesTitle: "Main services",
@@ -188,11 +188,11 @@ const copy = {
       },
       {
         q: "Do you have a laboratory on-site?",
-        a: "Yes, we have an on-site clinical laboratory. Most tests (glucose, cholesterol, A1C, thyroid, pregnancy) have same-day results.",
+        a: "Yes, we have an on-site clinical laboratory. Most tests (glucose, cholesterol, A1C, thyroid, pregnancy) are processed at the clinic.",
       },
       {
         q: "Do you perform I-693 immigration medical exams?",
-        a: "Yes. Our USCIS-certified Civil Surgeons perform the I-693 medical exam required for the Green Card. Notice: this service is temporarily paused until further notice.",
+        a: "Yes. Our USCIS-authorized Civil Surgeons perform the I-693 medical exam required for the Green Card. Notice: this service is temporarily paused until further notice.",
       },
       {
         q: "Where are you located?",
@@ -201,7 +201,7 @@ const copy = {
     ],
     finalCtaTitle: "Get medical care today",
     finalCtaDesc:
-      "Call now or walk into the clinic. No appointment needed, same-day care.",
+      "Call now or walk into the clinic. No appointment needed, care in Spanish.",
     finalCtaBullets: ["No appointment", "No insurance needed", "100% Spanish-speaking"],
   },
 } as const;

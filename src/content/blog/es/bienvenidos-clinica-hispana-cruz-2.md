@@ -53,7 +53,7 @@ Sobre el I-693: la clínica cuenta con Civil Surgeon autorizado por [USCIS](http
 
 No hace falta tener seguro médico. Los servicios tienen precio de pago directo y se aceptan efectivo, débito y crédito. Si quiere saber el costo antes de venir, llame y pregunte.
 
-Además hay paquetes con precio fijo, por ejemplo el Examen General de $89, que incluye examen general y examen de orina, con la consulta gratis. Las ofertas vigentes están en [promociones](/promociones); los precios de promoción pueden cambiar.
+Además hay paquetes, por ejemplo el Examen General de $89, que incluye examen general y examen de orina, con la consulta gratis. Las ofertas vigentes están en [promociones](/promociones); los precios de promoción pueden cambiar.
 
 ## ¿Cuándo no conviene venir a la clínica?
 

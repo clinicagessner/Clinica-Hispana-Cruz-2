@@ -52,7 +52,7 @@ About the I-693: the clinic has a Civil Surgeon authorized by [USCIS](https://ww
 
 Insurance isn't required here. Services carry self-pay prices, and the clinic accepts cash, debit and credit. Want to know the cost before you come? Just call and ask.
 
-There are also fixed-price packages, such as the $89 General Exam, which includes a general exam and urinalysis with the visit free. Current deals are on the [promotions](/promociones) page, and promotional prices can change.
+There are also packages, such as the $89 General Exam, which includes a general exam and urinalysis with the visit free. Current deals are on the [promotions](/promociones) page, and promotional prices can change.
 
 ## When to go somewhere else
 

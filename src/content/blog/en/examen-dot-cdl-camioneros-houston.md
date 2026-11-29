@@ -17,7 +17,7 @@ keywords:
   - "truck driver physical Houston"
 ---
 
-A DOT physical is the health screening federal rules require before you can drive a commercial vehicle. It covers your eyesight, hearing, blood pressure, a urine sample and your medical history. If you meet the standards, you walk out with your DOT medical certificate at that same visit. Clínica Hispana Cruz 2 offers it walk-in, in Spanish or English.
+A DOT physical is the health screening federal rules require before you can drive a commercial vehicle. It covers your eyesight, hearing, blood pressure, a urine sample and your medical history. If you meet the standards, you receive your DOT medical certificate. Clínica Hispana Cruz 2 offers it walk-in, in Spanish or English.
 
 ## What is the "medical card" everyone talks about?
 

@@ -2,7 +2,7 @@
 slug: "atencion-medica-sin-seguro-houston"
 title: "Sin seguro médico en Houston: cómo atenderse y saber el precio antes"
 metaTitle: "Sin seguro médico en Houston: opciones y precios claros"
-description: "Tres caminos para atenderse sin seguro en Houston: pago directo, Harris Health y el Marketplace. Qué preguntar antes de pagar y paquetes con precio fijo."
+description: "Tres caminos para atenderse sin seguro en Houston: pago directo, Harris Health y el Marketplace. Qué preguntar antes de pagar y paquetes médicos."
 date: "2026-03-17"
 dateModified: "2026-10-04"
 author: "Clínica Hispana Cruz 2"
@@ -48,7 +48,7 @@ Preguntar el precio no es de mala educación: es la forma más práctica de evit
 
 Si llama por teléfono, tenga a mano una descripción corta de su síntoma o del trámite (por ejemplo, "examen físico para la escuela" o "control de azúcar"). Así le pueden dar una respuesta más precisa.
 
-## Paquetes con precio fijo
+## Paquetes médicos
 
 Para quien paga de su bolsillo, los paquetes ayudan porque juntan varios estudios en un solo precio. Estos son los que aparecen en los volantes vigentes:
 

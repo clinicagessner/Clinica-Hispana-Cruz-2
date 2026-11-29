@@ -175,7 +175,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "Tengo flujo, comezón o mal olor. ¿Me indican el tratamiento en la consulta?",
-        "answer": "Sí. Evaluamos tus síntomas, tomamos un cultivo si es necesario y, en la mayoría de los casos, te indicamos el tratamiento en la misma visita. Si los síntomas son ardor al orinar, también hacemos examen de orina para descartar una infección urinaria."
+        "answer": "Sí. Evaluamos tus síntomas, tomamos un cultivo si es necesario y, en la mayoría de los casos, te indicamos el tratamiento con receta electrónica. Si los síntomas son ardor al orinar, también hacemos examen de orina para descartar una infección urinaria."
       },
       {
         "question": "¿Puedo llegar sin cita a hacerme el papanicolaou?",
@@ -205,7 +205,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
       },
       {
         "question": "I have discharge, itching or odor. Will treatment be prescribed at the visit?",
-        "answer": "Yes. We evaluate your symptoms, take a culture if needed and, in most cases, treatment is prescribed at the same visit. If your symptom is burning when urinating, we also run a urine test to rule out a UTI."
+        "answer": "Yes. We evaluate your symptoms, take a culture if needed and, in most cases, treatment is prescribed by e-prescription. If your symptom is burning when urinating, we also run a urine test to rule out a UTI."
       },
       {
         "question": "Can I walk in for a Pap smear?",
@@ -378,8 +378,8 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Ardor al orinar, ganas constantes de ir al baño aunque salga poco, orina turbia o con mal olor, y dolor en la parte baja del abdomen. Si además tienes fiebre o dolor en la espalda baja, ven el mismo día: la infección puede estar llegando a los riñones."
       },
       {
-        "question": "¿Me indican el tratamiento el mismo día?",
-        "answer": "Sí. Hacemos el examen de orina en la clínica, revisamos tus síntomas y, si hay infección, ese mismo día enviamos la receta a la farmacia que elijas."
+        "question": "¿Me indican el tratamiento en la consulta?",
+        "answer": "Sí. Hacemos el examen de orina en la clínica, revisamos tus síntomas y, si hay infección, enviamos la receta electrónica a la farmacia que elijas."
       },
       {
         "question": "¿Cuánto cuesta el examen de orina y el tratamiento sin seguro?",
@@ -408,8 +408,8 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
         "answer": "Burning when you urinate, a constant urge to go even if little comes out, cloudy or foul-smelling urine, and lower-abdomen pain. If you also have fever or lower-back pain, come in the same day: the infection may be reaching your kidneys."
       },
       {
-        "question": "Is treatment prescribed the same day?",
-        "answer": "Yes. We run the urine test in the clinic, review your symptoms and, if there's an infection, we send the prescription to your chosen pharmacy that same day."
+        "question": "Is treatment prescribed at the visit?",
+        "answer": "Yes. We run the urine test in the clinic, review your symptoms and, if there's an infection, we send the e-prescription to your chosen pharmacy."
       },
       {
         "question": "How much do the urine test and treatment cost without insurance?",
