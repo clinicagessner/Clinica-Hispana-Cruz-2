@@ -38,7 +38,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { SERVICES, SITE_CONFIG, CONTACT_INFO } from "@/lib/constants";
 import { getLocalizedService } from "@/lib/utils";
 import { getServiceFAQs } from "@/lib/service-faqs";
-import { getBlogPost } from "@/lib/blog";
+import { getBlogPost, getBlogPosts } from "@/lib/blog";
 import { SERVICE_BLOG_MAP } from "@/lib/service-blog-map";
 import { JsonLdBreadcrumb, JsonLdMedicalProcedure, JsonLdFAQ, JsonLdMedicalWebPage } from "@/components/seo/json-ld";
 import { ServicesDirectory } from "@/components/sections/services-directory";
@@ -167,9 +167,16 @@ export default async function ServicePage({ params }: Props) {
   const localePath = locale === "en" ? "/en" : "";
 
   // Blog posts that cover the same topic as this service
-  const relatedPosts = (SERVICE_BLOG_MAP[rawService.slug] ?? [])
-    .map((postSlug) => getBlogPost(postSlug, locale))
-    .filter((post) => post !== null);
+  // Los del mapa curado primero; después, los posts que enlazan a este servicio
+  // en el cuerpo (así los semanales nuevos no se quedan sin enlace desde un servicio).
+  const mappedSlugs = SERVICE_BLOG_MAP[rawService.slug] ?? [];
+  const serviceLink = new RegExp(`/servicios/${rawService.slug}(?![\\w-])`);
+  const relatedPosts = [
+    ...mappedSlugs.map((postSlug) => getBlogPost(postSlug, locale)),
+    ...getBlogPosts(locale).filter(
+      (post) => !mappedSlugs.includes(post.slug) && serviceLink.test(post.content),
+    ),
+  ].filter((post) => post !== null);
 
   const breadcrumbs = [
     { name: locale === "en" ? "Home" : "Inicio", url: `${SITE_CONFIG.baseUrl}${localePath}` },
