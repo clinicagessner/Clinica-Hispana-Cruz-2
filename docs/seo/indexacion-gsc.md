@@ -14,6 +14,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 69 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 01/12/2026
 
+- [ ] https://www.hispanac2.com/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
+- [ ] https://www.hispanac2.com/en/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
 - [ ] https://www.hispanac2.com  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/en  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-11-29
@@ -22,8 +24,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-11-29
 
 ## Tanda 70 — cambios del 2026-11-29 (limpieza §9)
 
@@ -50,6 +50,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
+
+## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
+- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
 
 ## Tanda 72
 
