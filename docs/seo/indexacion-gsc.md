@@ -12,18 +12,18 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 69 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 03/12/2026
+## Tanda 69 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.hispanac2.com/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.hispanac2.com/en/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
-- [ ] https://www.hispanac2.com  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/promociones  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/servicios/ginecologia  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.hispanac2.com/en/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 (post del blog semanal)
+- [x] https://www.hispanac2.com  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/servicios/ginecologia  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-11-29
 
 ## Tanda 70 — cambios del 2026-11-29 (limpieza §9)
 
