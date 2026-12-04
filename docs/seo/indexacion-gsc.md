@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026
+## Tanda 70 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
-- [ ] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
 
 ## Tanda 71 — cambios del 2026-11-29 (limpieza §9)
 
@@ -43,6 +43,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
 - [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
+
+## Tanda 75 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
+
+- [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
 
 ## Tanda 74
 
