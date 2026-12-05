@@ -6,27 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 97 de 104 URLs del sitemap indexadas · 7 sin indexar (2 desconocida · 2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar).
+**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 97 de 104 URLs del sitemap indexadas · 7 sin indexar (2 desconocida · 2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 70 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
-
-- [x] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
-
-## Tanda 71 — cambios del 2026-11-29 (limpieza §9)
+## Tanda 71 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 05/12/2026
 
 - [ ] https://www.hispanac2.com/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
 - [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
@@ -48,7 +35,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
 
-## Tanda 74
+## Tanda 76
 
 - [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 12 impr.
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 10 impr.
@@ -272,3 +259,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-11-29
+
+## Tanda 70 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
+
+- [x] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/orinar-a-cada-rato-hombre-causas-revision  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
