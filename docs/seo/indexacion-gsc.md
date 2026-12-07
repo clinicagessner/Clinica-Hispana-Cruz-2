@@ -6,33 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-06; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 97 de 104 URLs del sitemap indexadas · 7 sin indexar (2 desconocida · 2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar).
+**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 100 de 104 URLs del sitemap indexadas · 4 sin indexar (2 descubierta sin indexar · 1 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 71 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
-
-- [x] https://www.hispanac2.com/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
-- [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
-
-## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)
+## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 07/12/2026
 
 - [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
 - [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
-
-## Tanda 75 — cambios del 2026-12-05 (devueltas por error de GSC el 04/12)
-
 - [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
 
 ## Tanda 76
@@ -40,8 +23,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 12 impr.
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 10 impr.
 - [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 5 impr.
-- [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-10-04 · desconocida · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-10-04 · desconocida · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
 
 ## Historial (tandas pedidas)
@@ -272,3 +255,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29
+
+## Tanda 71 — cambios del 2026-11-29 (limpieza §9)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
+
+- [x] https://www.hispanac2.com/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-sintomas-tratamiento-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/examen-dot-cdl-camioneros-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
+- [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
