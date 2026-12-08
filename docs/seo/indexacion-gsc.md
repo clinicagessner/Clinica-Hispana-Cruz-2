@@ -12,13 +12,13 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026
+## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.hispanac2.com/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.hispanac2.com/en/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
-- [ ] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
+- [x] https://www.hispanac2.com/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.hispanac2.com/en/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
 
 ## Tanda 74
 
