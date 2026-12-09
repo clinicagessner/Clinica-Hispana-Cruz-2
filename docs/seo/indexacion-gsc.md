@@ -6,19 +6,12 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 100 de 104 URLs del sitemap indexadas · 4 sin indexar (2 descubierta sin indexar · 1 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-09; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 100 de 106 URLs del sitemap indexadas · 6 sin indexar (2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
+2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
-
-## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
-
-- [x] https://www.hispanac2.com/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [x] https://www.hispanac2.com/en/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
-- [x] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
-- [x] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
-- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
 
 ## Tanda 74
 
@@ -270,3 +263,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/en/blog/atencion-medica-sin-seguro-houston  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
 - [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-11-29
+
+## Tanda 73 — cambios del 2026-12-01 (devueltas de la tanda de hoy por el post del blog semanal)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
+
+- [x] https://www.hispanac2.com/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.hispanac2.com/en/blog/que-detecta-examen-heces-como-tomar-muestra  — cambiada 2026-12-08 (post nuevo del blog semanal)
+- [x] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
+- [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
