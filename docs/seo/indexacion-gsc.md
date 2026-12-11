@@ -13,18 +13,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
 
 - [ ] https://www.hispanac2.com/  — cambiada 2026-12-11
 - [ ] https://www.hispanac2.com/en  — cambiada 2026-12-11
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-11
 - [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
 
 ## Tanda 76
 
 - [ ] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-10-15 · rastreada 2026-09-19 · indexada · pedida 2026-10-11 · 112 impr.
 - [ ] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-10-04 · rastreada 2026-08-25 · indexada · 72 impr.
-- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-10-04 · rastreada 2026-08-25 · indexada · 48 impr.
 - [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-10-04 · rastreada 2026-09-30 · indexada · 39 impr.
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · indexada · 25 impr.
@@ -42,7 +43,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-10-04 · desconocida · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-10-04 · desconocida · 0 impr.
 
