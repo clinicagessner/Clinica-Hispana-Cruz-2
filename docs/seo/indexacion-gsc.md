@@ -13,14 +13,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026
+## Tanda 82 — cambios del 2026-12-12 (devueltas por error de GSC el 11/12)
 
-- [ ] https://www.hispanac2.com/  — cambiada 2026-12-11
-- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-11
-- [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
-- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
+- [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
+- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
+
+## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.hispanac2.com/  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
 
 ## Tanda 76
 
