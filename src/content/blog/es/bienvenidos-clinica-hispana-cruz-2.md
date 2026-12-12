@@ -43,11 +43,11 @@ Todo lo que se ofrece aparece en [servicios](/servicios). Aquí va un resumen po
 - **Enfermedades de largo plazo:** controles periódicos de azúcar, presión y colesterol (vea [condiciones crónicas](/servicios/condiciones-cronicas)).
 - **Laboratorio y estudios:** [exámenes de sangre](/servicios/examenes-sangre), orina y heces, prueba de tuberculosis, ETS, electrocardiograma y ultrasonido.
 - **Mujer y hombre:** Papanicolaou, chequeo de la mujer, prueba de embarazo y anticonceptivos; chequeo con PSA para el hombre.
-- **Exámenes y trámites:** físico escolar y deportivo, examen DOT para CDL, alcohol y drogas, y el [examen de inmigración I-693](/servicios/examenes-inmigracion).
+- **Exámenes y trámites:** físico escolar y deportivo, examen DOT para CDL, alcohol y drogas, y el [examen de inmigración I-693](/servicios/examenes-inmigracion) (temporalmente pausado hasta nuevo aviso).
 - **Procedimientos:** suturas, curación de heridas, cirugías menores, drenaje de abscesos y uñas encarnadas.
 - **Prevención:** vacunas de gripe y tétanos, y sueros vitaminados.
 
-Sobre el I-693: la clínica cuenta con Civil Surgeon autorizado por [USCIS](https://www.uscis.gov/es), que es el profesional que la ley exige para firmar el examen médico de inmigración. Para el examen DOT, el contenido sigue los requisitos de salud que publica la [FMCSA](https://www.fmcsa.dot.gov/medical/driver-medical-requirements/driver-medical-fitness-duty).
+Sobre el I-693 (temporalmente pausado hasta nuevo aviso): la clínica cuenta con Civil Surgeon autorizado por [USCIS](https://www.uscis.gov/es), que es el profesional que la ley exige para firmar el examen médico de inmigración. Para el examen DOT, el contenido sigue los requisitos de salud que publica la [FMCSA](https://www.fmcsa.dot.gov/medical/driver-medical-requirements/driver-medical-fitness-duty).
 
 ## ¿Cómo se paga si no tiene seguro?
 

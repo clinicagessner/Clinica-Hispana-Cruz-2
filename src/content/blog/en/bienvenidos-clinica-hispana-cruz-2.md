@@ -42,11 +42,11 @@ The full list lives on the [services](/servicios) page. Here it is grouped by ty
 - **Long-term conditions:** diabetes, blood pressure and cholesterol follow-up under [chronic conditions](/servicios/condiciones-cronicas).
 - **Lab and diagnostics:** [blood tests](/servicios/examenes-sangre), urine and stool tests, TB testing, STDs, EKG and ultrasound.
 - **Women and men:** Pap smears, women's checkups, pregnancy tests and birth control; PSA checkups for men.
-- **Exams and paperwork:** school and sports physicals, DOT exams for CDL drivers, drug and alcohol testing, and the [I-693 immigration exam](/servicios/examenes-inmigracion).
+- **Exams and paperwork:** school and sports physicals, DOT exams for CDL drivers, drug and alcohol testing, and the [I-693 immigration exam](/servicios/examenes-inmigracion) (temporarily paused until further notice).
 - **Procedures:** stitches, wound care, minor surgery, abscess drainage and ingrown toenails.
 - **Prevention:** flu and tetanus shots, plus vitamin IV drips.
 
-About the I-693: the clinic has a Civil Surgeon authorized by [USCIS](https://www.uscis.gov/), the type of provider required to sign the immigration medical exam. For DOT exams, the evaluation follows the driver health standards published by the [FMCSA](https://www.fmcsa.dot.gov/medical/driver-medical-requirements/driver-medical-fitness-duty).
+About the I-693 (temporarily paused until further notice): the clinic has a Civil Surgeon authorized by [USCIS](https://www.uscis.gov/), the type of provider required to sign the immigration medical exam. For DOT exams, the evaluation follows the driver health standards published by the [FMCSA](https://www.fmcsa.dot.gov/medical/driver-medical-requirements/driver-medical-fitness-duty).
 
 ## Paying without insurance
 
