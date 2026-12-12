@@ -6,11 +6,10 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-10-01: antiguos (2026-10-01): --sin-fetch):** 46 de 106 URLs del sitemap indexadas · 60 sin indexar (33 descubierta sin indexar · 20 sin datos · 5 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-12; URL Inspection API, datos de hoy 2026-12-12):** 102 de 106 URLs del sitemap indexadas · 4 sin indexar (2 descubierta sin indexar · 1 rastreada sin indexar · 1 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 23 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 30 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
 ## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026
@@ -22,83 +21,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
 - [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
 
-## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+## Tanda 84
 
-- [x] https://www.hispanac2.com/  — cambiada 2026-12-11
-- [x] https://www.hispanac2.com/en  — cambiada 2026-12-11
-- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-11
-- [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
-- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
-
-## Tanda 76
-
-- [ ] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-10-15 · rastreada 2026-09-19 · indexada · pedida 2026-10-11 · 112 impr.
-- [ ] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-10-04 · rastreada 2026-08-25 · indexada · 72 impr.
-- [ ] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-10-04 · rastreada 2026-08-25 · indexada · 48 impr.
-- [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-10-04 · rastreada 2026-09-30 · indexada · 39 impr.
-- [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · indexada · 25 impr.
-- [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 21 impr.
-- [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 14 impr.
-- [ ] https://www.hispanac2.com/en/blog  — cambiada 2026-10-04 · rastreada 2026-08-30 · indexada · 3 impr.
-- [ ] https://www.hispanac2.com/en/servicios/enfermedades-respiratorias  — cambiada 2026-10-04 · rastreada 2026-07-11 · indexada · 1 impr.
-
-## Tanda 77
-
-- [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-10-15 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 2 impr.
+- [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-10-04 · desconocida · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-10-04 · desconocida · 0 impr.
-
-## Tanda 78
-
-- [ ] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-10-04 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/blog/colicos-menstruales-fuertes-cuando-revisarse  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.hispanac2.com/blog/diabetes-heridas-pies-infecciones-piel  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.hispanac2.com/blog/dolor-lado-derecho-costillas-vesicula-ultrasonido  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.hispanac2.com/blog/nino-vomito-diarrea-deshidratacion-que-darle  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.hispanac2.com/blog/tomar-presion-en-casa-brazalete-postura-registro  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/alergias  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
-
-## Tanda 79
-
-- [ ] https://www.hispanac2.com/servicios/curacion-heridas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/drenaje-abscesos  — cambiada 2026-10-15 · desconocida · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/examen-fisico-escolar  — cambiada 2026-10-04 · desconocida · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/examen-heces  — cambiada 2026-11-08 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/extraccion-implantes  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/prueba-tuberculosis  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/suturas-heridas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-
-## Tanda 80
-
-- [ ] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.hispanac2.com/servicios/unas-encarnadas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
-- [ ] https://www.hispanac2.com/en/blog/colicos-menstruales-fuertes-cuando-revisarse  — cambiada 2026-11-17 · sin datos de inspección · pedida 2026-11-17 · 0 impr.
-- [ ] https://www.hispanac2.com/en/blog/diabetes-heridas-pies-infecciones-piel  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
-- [ ] https://www.hispanac2.com/en/blog/dolor-lado-derecho-costillas-vesicula-ultrasonido  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
-- [ ] https://www.hispanac2.com/en/blog/nino-vomito-diarrea-deshidratacion-que-darle  — cambiada 2026-11-03 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.hispanac2.com/en/blog/tomar-presion-en-casa-brazalete-postura-registro  — cambiada 2026-10-27 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/condiciones-cronicas  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-10-15 · descubierta sin indexar · pedida 2026-10-19 · 0 impr.
-
-## Tanda 81
-
-- [ ] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-11-08 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-04 · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-10-04 · desconocida · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -349,3 +279,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-01
 - [x] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-01
 - [x] https://www.hispanac2.com/en/blog/infeccion-urinaria-adultos-mayores-confusion-senales  — cambiada 2026-12-05
+
+## Tanda 75 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.hispanac2.com/  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
