@@ -13,8 +13,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 16 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 82 — cambios del 2026-12-12 (devueltas por error de GSC el 11/12)
+## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026
 
+- [ ] https://www.hispanac2.com/  — cambiada 2026-12-12
+- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-12
+- [ ] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
+- [ ] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
 - [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
 
