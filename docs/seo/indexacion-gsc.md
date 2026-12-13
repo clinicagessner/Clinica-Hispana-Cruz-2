@@ -6,20 +6,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos de hoy 2026-12-12):** 102 de 106 URLs del sitemap indexadas · 4 sin indexar (2 descubierta sin indexar · 1 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-12: antiguos (2026-12-12): --sin-fetch):** 102 de 106 URLs del sitemap indexadas · 4 sin indexar (2 descubierta sin indexar · 1 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
-
-## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
-
-- [x] https://www.hispanac2.com/  — cambiada 2026-12-12
-- [x] https://www.hispanac2.com/en  — cambiada 2026-12-12
-- [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
-- [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
-- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
-- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
 
 ## Tanda 84
 
@@ -288,3 +279,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-11
 - [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-10 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-10-16 · 0 impr.
 - [x] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-10 · desconocida · pedida 2026-10-16 · 0 impr.
+
+## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.hispanac2.com/  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
