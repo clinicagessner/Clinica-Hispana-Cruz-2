@@ -12,14 +12,14 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026
+## Tanda 83 — cambios del 2026-12-12 (análisis diario: I-693 pausado en el ¿Qué es…? de la home y el post de bienvenida; más las 2 devueltas por error de GSC el 11/12, antes tanda 82)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.hispanac2.com/  — cambiada 2026-12-12
-- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-12
-- [ ] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
-- [ ] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
-- [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
-- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/en/blog/bienvenidos-clinica-hispana-cruz-2  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-12
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-12
 
 ## Tanda 84
 
