@@ -12,6 +12,11 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 85 — cambios del 2026-12-15 (post del blog semanal)  📨 ENVIADA 15/12/2026
+
+- [ ] https://www.hispanac2.com/blog/ayuno-analisis-sangre-que-tomar-y-que-no  — cambiada 2026-12-15
+- [ ] https://www.hispanac2.com/en/blog/ayuno-analisis-sangre-que-tomar-y-que-no  — cambiada 2026-12-15
+
 ## Tanda 84
 
 - [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 11 impr.
