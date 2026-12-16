@@ -26,6 +26,15 @@ const nextConfig: NextConfig = {
     // redirects de migración del proyecto de referencia. Añadir aquí solo si el
     // dominio tuvo una web anterior con URLs que migrar.
     return [
+      // La copia de producción en vercel.app respondía 200 y Google la usaba para
+      // descubrir URLs (2026-12-16): 308 al dominio. Solo este host exacto (las
+      // vistas previas de Vercel siguen funcionando).
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "clinica-hispana-cruz-2.vercel.app" }],
+        destination: "https://www.hispanac2.com/:path*",
+        permanent: true,
+      },
       // Rutas renombradas al español (2026-07): conservar las inglesas como redirect
       { source: "/services/:path*", destination: "/servicios/:path*", permanent: true },
       { source: "/en/services/:path*", destination: "/en/servicios/:path*", permanent: true },
