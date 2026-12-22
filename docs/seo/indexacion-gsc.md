@@ -12,6 +12,11 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 87 — cambios del 2026-12-22 (post del blog semanal)  📨 ENVIADA 22/12/2026
+
+- [ ] https://www.hispanac2.com/blog/h-pylori-bacteria-estomago-sintomas-prueba  — cambiada 2026-12-22
+- [ ] https://www.hispanac2.com/en/blog/h-pylori-bacteria-estomago-sintomas-prueba  — cambiada 2026-12-22
+
 ## Tanda 86
 
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 10 impr.
