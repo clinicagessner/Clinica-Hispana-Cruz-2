@@ -20,6 +20,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en  — cambiada 2026-12-25
 
+## Tanda 90 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-25
+- [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-25
+- [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-25
+- [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-25
+
 ## Tanda 88
 
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 10 impr.
