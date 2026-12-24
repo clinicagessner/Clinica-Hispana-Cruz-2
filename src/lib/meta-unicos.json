@@ -1,0 +1,32 @@
+{
+ "es|services|condiciones-cronicas": {
+  "t": "Control de Diabetes, Hipertensión y Colesterol | Cruz 2"
+ },
+ "en|services|condiciones-cronicas": {
+  "t": "Diabetes, Hypertension & Cholesterol Care | Cruz 2"
+ },
+ "es|services|tiroides": {
+  "t": "Exámenes y Tratamiento de la Tiroides | Clínica Hispana Cruz 2"
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Cruz 2"
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Cruz 2"
+ },
+ "es|services|examen-fisico-escolar": {
+  "t": "Chequeos Físicos Escolares y Deportivos | Clínica Hispana Cruz 2"
+ },
+ "en|services|enfermedades-transmision-sexual": {
+  "t": "Sexually Transmitted Disease (STD) Testing | Cruz 2"
+ },
+ "es|blog|salud-hombre-houston-chequeos-preventivos": {
+  "t": "Salud del Hombre en Houston: Chequeos Preventivos | Cruz 2"
+ },
+ "en|blog|salud-hombre-houston-chequeos-preventivos": {
+  "t": "Men's Health in Houston: Preventive Checkups | Cruz 2"
+ },
+ "en|blog|guia-examen-medico-inmigracion-i693-houston": {
+  "t": "I-693 Medical Exam in North Houston: Step by Step | Cruz 2"
+ }
+}
