@@ -375,7 +375,7 @@ export const SERVICE_FAQS: Record<string, ServiceFAQs> = {
     "faqs": [
       {
         "question": "¿Cómo sé si lo que tengo es una infección urinaria?",
-        "answer": "Ardor al orinar, ganas constantes de ir al baño aunque salga poco, orina turbia o con mal olor, y dolor en la parte baja del abdomen. Si además tienes fiebre o dolor en la espalda baja, ven el mismo día: la infección puede estar llegando a los riñones."
+        "answer": "Lo más común es que arda al orinar, que sientas que tienes que ir al baño a cada rato aunque salga poco, que la orina se vea turbia o huela fuerte y que duela abajo del vientre. Con fiebre o dolor en la espalda baja, no esperes: ven ese mismo día, porque puede estar afectando los riñones."
       },
       {
         "question": "¿Me indican el tratamiento en la consulta?",
