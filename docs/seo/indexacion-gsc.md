@@ -8,7 +8,7 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 <!-- tandas:auto -->
 **Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 104 de 110 URLs del sitemap indexadas · 6 sin indexar (2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar · 1 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 6 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
@@ -27,8 +27,21 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-25
 
-## Tanda 88
+## Tanda 91 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
+- [ ] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/servicios/examen-fisico-escolar  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/en/servicios/condiciones-cronicas  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/en/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
+
+## Tanda 92
+
+- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-24 · rastreada 2026-12-13 · indexada · pedida 2026-12-12 · 76 impr.
+- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-24 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 473 impr.
 - [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-10-04 · rastreada 2026-07-16 · rastreada sin indexar · 10 impr.
 - [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 9 impr.
 - [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 7 impr.
