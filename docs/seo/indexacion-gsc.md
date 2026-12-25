@@ -40,7 +40,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-25
 
-## Tanda 100
+## Tanda 108
 
 - [ ] https://www.hispanac2.com/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-08-20 · indexada · pedida 2026-11-08 · 437 impr.
 - [ ] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-18 · indexada · pedida 2026-12-04 · 232 impr.
@@ -53,7 +53,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-11 · 0 impr.
 - [ ] https://www.hispanac2.com/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
 
-## Tanda 101
+## Tanda 109
 
 - [ ] https://www.hispanac2.com/servicios/drenaje-abscesos  — cambiada 2026-12-25 · desconocida · pedida 2026-10-19 · 0 impr.
 - [ ] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-13 · 0 impr.
@@ -66,7 +66,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
 - [ ] https://www.hispanac2.com/servicios/unas-encarnadas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-18 · 0 impr.
 
-## Tanda 102
+## Tanda 110
 
 - [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-09-06 · indexada · pedida 2026-12-08 · 95 impr.
 - [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-09-19 · rastreada sin indexar · pedida 2026-12-03 · 69 impr.
@@ -79,7 +79,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/blog  — cambiada 2026-10-04 · rastreada 2026-08-30 · indexada · 3 impr.
 - [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 
-## Tanda 103
+## Tanda 111
 
 - [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
@@ -92,7 +92,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
-## Tanda 104
+## Tanda 112
 
 - [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 0 impr.
@@ -105,7 +105,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/blog/diabetes-heridas-pies-infecciones-piel  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
 - [ ] https://www.hispanac2.com/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 
-## Tanda 105
+## Tanda 113
 
 - [ ] https://www.hispanac2.com/blog/dolor-lado-derecho-costillas-vesicula-ultrasonido  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
 - [ ] https://www.hispanac2.com/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
@@ -118,7 +118,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/en/blog/diabetes-heridas-pies-infecciones-piel  — cambiada 2026-11-10 · sin datos de inspección · pedida 2026-11-11 · 0 impr.
 - [ ] https://www.hispanac2.com/en/blog/dolor-garganta-estreptococo-o-virus-prueba  — cambiada 2026-11-29 · sin datos de inspección · pedida 2026-12-04 · 0 impr.
 
-## Tanda 106
+## Tanda 114
 
 - [ ] https://www.hispanac2.com/en/blog/dolor-lado-derecho-costillas-vesicula-ultrasonido  — cambiada 2026-10-20 · sin datos de inspección · pedida 2026-10-21 · 0 impr.
 - [ ] https://www.hispanac2.com/en/blog/hemoglobina-a1c-que-mide-cada-cuanto-revisarla  — cambiada 2026-12-01 · sin datos de inspección · pedida 2026-12-03 · 0 impr.
