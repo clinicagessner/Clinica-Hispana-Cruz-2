@@ -103,12 +103,12 @@
       "hoursWeekday": "Lunes a Viernes: 9:00 AM - 9:00 PM",
       "hoursWeekend": "Sábado y Domingo: 9:00 AM - 9:00 PM",
       "email": "Correo",
-      "footerNote": "Estamos ubicados en el corazón de Houston, con fácil acceso y estacionamiento gratuito."
+      "footerNote": "Nos encuentras en Kuykendahl Rd, Houston, con fácil acceso y estacionamiento gratuito."
     }
   },
   "faq": {
     "title": "Preguntas Frecuentes sobre Nuestra Clínica Hispana",
-    "subtitle": "Respuestas a las preguntas más comunes sobre servicios médicos en Houston",
+    "subtitle": "Dudas frecuentes sobre la atención en Clínica Hispana Cruz 2",
     "q1": "¿Necesito cita previa?",
     "a1": "No. En Kuykendahl atendemos por orden de llegada durante todo el horario, sin necesidad de cita. Si le conviene más una hora fija, llámenos y se la reservamos.",
     "q2": "¿Aceptan pacientes sin seguro médico?",
@@ -154,7 +154,7 @@
     "call": "Llamar"
   },
   "footer": {
-    "tagline": "Su clínica hispana en Houston, TX: su salud es nuestra prioridad",
+    "tagline": "Clínica Hispana Cruz 2: su salud es nuestra prioridad",
     "quickLinks": "Enlaces Rápidos",
     "services": "Servicios Populares",
     "allServices": "Ver todos los servicios →",
@@ -221,7 +221,7 @@
   "chronicCare": {
     "badge": "Cuidado Continuo",
     "title": "Control de Diabetes e Hipertensión en Houston",
-    "subtitle": "Programa integral de monitoreo y tratamiento para diabetes, hipertensión, colesterol alto y tiroides. Laboratorio con resultados rápidos, ajuste de medicamentos y educación en español.",
+    "subtitle": "Diabetes, hipertensión, colesterol y tiroides: en Clínica Hispana Cruz 2 hacemos laboratorio y ajuste de medicamentos; en Kuykendahl Rd, Houston, educación en español.",
     "conditionsTitle": "Condiciones que tratamos",
     "conditions": {
       "diabetes": "Diabetes",
@@ -249,13 +249,13 @@
     "reviewedBy": "Revisado por el equipo médico de Clínica Hispana Cruz 2",
     "relatedPosts": "Artículos Relacionados",
     "ctaTitle": "¿Necesita atención médica?",
-    "ctaDescription": "Estamos aquí para ayudarle. Llame ahora para agendar su cita o visite nuestra clínica sin cita previa.",
+    "ctaDescription": "Clínica Hispana Cruz 2 le ayuda hoy: llame o venga a Kuykendahl Rd, Houston sin cita.",
     "callNow": "Llamar ahora:"
   },
   "promotions": {
     "eyebrow": "Promociones",
     "title": "Promociones y Paquetes de Salud",
-    "subtitle": "Aproveche nuestros paquetes médicos a precios accesibles en Houston, TX. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "subtitle": "Paquetes médicos de Clínica Hispana Cruz 2 a precios accesibles. En Kuykendahl Rd, Houston atendemos en español, sin cita ni seguro.",
     "viewAll": "Ver todas las promociones",
     "viewPromotion": "Ver promoción",
     "viewDetail": "Ver detalles",
@@ -273,18 +273,18 @@
     "reviewsSuffix": "+ reseñas en Google",
     "pageEyebrow": "Promociones",
     "pageTitle": "Promociones de Nuestra Clínica Hispana en Houston",
-    "pageSubtitle": "Paquetes médicos a precios accesibles. Atención 100% en español, sin cita previa y sin necesidad de seguro.",
+    "pageSubtitle": "Paquetes a buen precio en Clínica Hispana Cruz 2: en español, sin cita y sin seguro.",
     "faqTitle": "Preguntas frecuentes sobre las promociones",
     "faq": {
       "q1": "¿Hasta cuándo están disponibles las promociones?",
-      "a1": "Nuestras promociones son por tiempo limitado y los precios pueden cambiar. Le recomendamos llamarnos o escribirnos para confirmar la disponibilidad y agendar su cita.",
+      "a1": "Promociones por tiempo limitado en Clínica Hispana Cruz 2. Confirme precio por teléfono antes de visitar Kuykendahl Rd, Houston.",
       "q2": "¿Necesito cita o seguro médico?",
-      "a2": "No necesita seguro médico. Atendemos sin cita previa y también puede agendar con anticipación. Manejamos precios accesibles de pago directo.",
+      "a2": "Sin seguro en Clínica Hispana Cruz 2: pago directo. Sin cita en Kuykendahl Rd, Houston, o agende si prefiere.",
       "q3": "¿Cómo reservo una promoción?",
-      "a3": "Puede llamarnos, usar el botón Cómo llegar para visitarnos, o llenar el formulario de contacto y nuestro equipo se comunicará con usted para coordinar su cita."
+      "a3": "Llame a Clínica Hispana Cruz 2, use el botón Cómo llegar hacia Kuykendahl Rd, Houston o llene el formulario y le contactamos."
     },
     "formTitle": "¿Le interesa una promoción? Escríbanos",
-    "formSubtitle": "Déjenos sus datos y le contactamos para agendar su cita.",
+    "formSubtitle": "Deje sus datos y Clínica Hispana Cruz 2 le llama para agendar.",
     "metaTitle": "Promociones médicas en Houston | Clínica Hispana Cruz 2",
     "metaDescription": "Paquetes médicos en Clínica Hispana Cruz 2, norte de Houston: chequeos de mujer y hombre, perfil hormonal y examen DOT. Sin cita."
   },
