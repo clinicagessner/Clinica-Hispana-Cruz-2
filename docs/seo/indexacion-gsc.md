@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 89 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/promociones  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
 
 ## Tanda 91 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
