@@ -6,31 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 104 de 110 URLs del sitemap indexadas · 6 sin indexar (2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar · 1 desconocida).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 104 de 110 URLs del sitemap indexadas · 6 sin indexar (2 descubierta sin indexar · 2 sin datos · 1 rastreada sin indexar · 1 desconocida).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 89 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.hispanac2.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en  — cambiada 2026-12-25
-
-## Tanda 90 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
 - [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/servicios/infecciones-urinarias  — cambiada 2026-12-25
 - [ ] https://www.hispanac2.com/en/servicios/farmacia  — cambiada 2026-12-25
+- [ ] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-12-24
+- [ ] https://www.hispanac2.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
 
 ## Tanda 91 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 
-- [ ] https://www.hispanac2.com/servicios/tiroides  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/en/blog/guia-examen-medico-inmigracion-i693-houston  — cambiada 2026-12-24
 - [ ] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-12-24
 - [ ] https://www.hispanac2.com/servicios/examen-fisico-escolar  — cambiada 2026-12-24
 - [ ] https://www.hispanac2.com/en/servicios/condiciones-cronicas  — cambiada 2026-12-24
