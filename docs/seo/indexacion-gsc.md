@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 91 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026
+## Tanda 91 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/servicios/examen-fisico-escolar  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/en/servicios/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/en/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.hispanac2.com/servicios/examen-heces  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/en/servicios/examen-heces  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios/examenes-inmigracion  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/servicios/examen-fisico-escolar  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/en/servicios/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/en/servicios/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.hispanac2.com/servicios/examen-heces  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/en/servicios/examen-heces  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/ginecologia  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/examenes-inmigracion  — cambiada 2026-12-25
 
 ## Tanda 93 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
 
