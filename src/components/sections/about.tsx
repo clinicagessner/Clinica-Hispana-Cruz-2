@@ -12,14 +12,17 @@ export async function About() {
   const [t, locale] = await Promise.all([getTranslations("about"), getLocale()]);
   const localePath = locale === "en" ? "/en" : "";
 
-  const link = (slug: string) => (chunks: React.ReactNode) => (
-    <Link
-      href={`${localePath}/servicios/${slug}`}
-      className="text-red-primary font-medium hover:underline underline-offset-4"
-    >
-      {chunks}
-    </Link>
-  );
+  const link = (slug: string) =>
+    function ServiceLink(chunks: React.ReactNode) {
+      return (
+        <Link
+          href={`${localePath}/servicios/${slug}`}
+          className="text-red-primary font-medium hover:underline underline-offset-4"
+        >
+          {chunks}
+        </Link>
+      );
+    };
 
   return (
     <section id="sobre-la-clinica" aria-labelledby="about-title" className="py-12 md:py-16 bg-white">
