@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-05).
 <!-- /tandas:auto -->
 
-## Tanda 93 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026
+## Tanda 93 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.hispanac2.com/en/servicios/examenes-inmigracion  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com/servicios/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.hispanac2.com  — cambiada 2026-12-27 · rastreada 2026-12-17 · indexada · pedida 2026-12-25 · 8825 impr.
-- [ ] https://www.hispanac2.com/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-08 · 1465 impr.
-- [ ] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 1022 impr.
-- [ ] https://www.hispanac2.com/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-08 · indexada · pedida 2026-10-18 · 1003 impr.
-- [ ] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-04 · 771 impr.
-- [ ] https://www.hispanac2.com/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-10-19 · 628 impr.
-- [ ] https://www.hispanac2.com/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-11-04 · 543 impr.
-- [ ] https://www.hispanac2.com/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-13 · 482 impr.
+- [x] https://www.hispanac2.com/en/servicios/examenes-inmigracion  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com/servicios/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.hispanac2.com  — cambiada 2026-12-27 · rastreada 2026-12-17 · indexada · pedida 2026-12-25 · 8825 impr.
+- [x] https://www.hispanac2.com/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-11-08 · 1465 impr.
+- [x] https://www.hispanac2.com/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 1022 impr.
+- [x] https://www.hispanac2.com/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-11-08 · indexada · pedida 2026-10-18 · 1003 impr.
+- [x] https://www.hispanac2.com/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-04 · 771 impr.
+- [x] https://www.hispanac2.com/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-10-19 · 628 impr.
+- [x] https://www.hispanac2.com/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-11-04 · 543 impr.
+- [x] https://www.hispanac2.com/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-13 · 482 impr.
 
 ## Tanda 94
 
