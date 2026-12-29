@@ -35,6 +35,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Service } from "@/types";
+import { I693_PAUSADO, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 const iconMap: Record<string, React.ElementType> = {
   Stethoscope,
@@ -163,6 +164,13 @@ export function ServicesFilter({ services, categories }: ServicesFilterProps) {
                         <IconComponent className="size-5" weight="duotone" />
                       </div>
                     </div>
+
+                    {/* Servicio pausado temporalmente */}
+                    {I693_PAUSADO && I693_SERVICE_SLUGS.includes(service.slug) && (
+                      <Badge className="absolute top-3 left-3 bg-amber-100 text-amber-900 border border-amber-300 hover:bg-amber-100 text-xs shadow-lg">
+                        {locale === "en" ? "Temporarily paused" : "Temporalmente pausado"}
+                      </Badge>
+                    )}
 
                     {/* Popular Badge */}
                     {service.highlighted && (

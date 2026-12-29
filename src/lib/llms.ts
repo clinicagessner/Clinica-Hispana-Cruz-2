@@ -10,6 +10,7 @@ import { getLocalizedPromotions } from "@/lib/promotions";
 import { getBlogPosts } from "@/lib/blog";
 import { getServiceFAQs } from "@/lib/service-faqs";
 import type { Service } from "@/types";
+import { I693_PAUSADO, I693_SERVICE_SLUGS, I693_POST_SLUGS } from "@/lib/pausas";
 
 // Generadores de /llms.txt y /llms-full.txt. Se construyen desde los mismos
 // datos que alimentan el sitio (servicios, promociones, blog, contacto) para
@@ -20,6 +21,12 @@ const BASE = SITE_CONFIG.baseUrl;
 // Toda URL como enlace Markdown: sin enlaces, los agentes (y Lighthouse
 // Agentic Browsing) no reconocen el archivo como índice navegable.
 const link = (label: string, url: string) => `[${label}](${url})`;
+
+// Coletilla para el I-693 mientras está pausado (src/lib/pausas.ts).
+const pausaServicio = (slug: string) =>
+  I693_PAUSADO && I693_SERVICE_SLUGS.includes(slug) ? " (temporarily paused until further notice / temporalmente pausado hasta nuevo aviso)" : "";
+const pausaPost = (slug: string) =>
+  I693_PAUSADO && I693_POST_SLUGS.includes(slug) ? " (the I-693 exam is temporarily paused until further notice / el examen I-693 está temporalmente pausado hasta nuevo aviso)" : "";
 
 const CATEGORY_ORDER: Service["category"][] = [
   "medicina-general",
@@ -102,7 +109,7 @@ ${groups
 ${g.services
   .map(
     (s) =>
-      `- ${link(compactTitle(s.title), `${BASE}/servicios/${s.slug}`)} / ${link(compactTitle(s.titleEn ?? s.title), `${BASE}/en/servicios/${s.slug}`)}`
+      `- ${link(compactTitle(s.title), `${BASE}/servicios/${s.slug}`)} / ${link(compactTitle(s.titleEn ?? s.title), `${BASE}/en/servicios/${s.slug}`)}${pausaServicio(s.slug)}`
   )
   .join("\n")}`
   )
@@ -138,7 +145,7 @@ ${posts
   .map((p) => {
     const en = postsEn.find((e) => e.slug === p.slug);
     const modified = p.dateModified ? `, updated ${p.dateModified}` : "";
-    return `- ${link(p.title, `${BASE}/blog/${p.slug}`)} (${p.date}${modified})${en ? ` / ${link(en.title, `${BASE}/en/blog/${p.slug}`)}` : ""}`;
+    return `- ${link(p.title, `${BASE}/blog/${p.slug}`)} (${p.date}${modified})${en ? ` / ${link(en.title, `${BASE}/en/blog/${p.slug}`)}` : ""}${pausaPost(p.slug)}`;
   })
   .join("\n")}
 
@@ -173,7 +180,7 @@ ${g.services
         ? `\nPreguntas frecuentes:\n${faqs.map((f) => `- P: ${f.question}\n  R: ${f.answer}`).join("\n")}`
         : "";
     return `
-#### ${compactTitle(s.title)} / ${compactTitle(s.titleEn ?? s.title)}
+#### ${compactTitle(s.title)} / ${compactTitle(s.titleEn ?? s.title)}${pausaServicio(s.slug)}
 - Spanish page: ${link(compactTitle(s.title), `${BASE}/servicios/${s.slug}`)}
 - English page: ${link(compactTitle(s.titleEn ?? s.title), `${BASE}/en/servicios/${s.slug}`)}
 - Summary (EN): ${s.descriptionEn ?? s.description}
@@ -218,7 +225,7 @@ ${posts
   .map((p) => {
     const en = postsEn.find((e) => e.slug === p.slug);
     return `
-### ${p.title}${en ? ` / ${en.title}` : ""}
+### ${p.title}${en ? ` / ${en.title}` : ""}${pausaPost(p.slug)}
 - Published: ${p.date}${p.dateModified ? ` · Updated: ${p.dateModified}` : ""}
 - Author: ${p.author}
 - Spanish: ${link(p.title, `${BASE}/blog/${p.slug}`)}${en ? `\n- English: ${link(en.title, `${BASE}/en/blog/${p.slug}`)}` : ""}
