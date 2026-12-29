@@ -12,6 +12,11 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 29/12/2026
+
+- [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
+- [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
+
 ## Tanda 94  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
 - [x] https://www.hispanac2.com/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-06 · 360 impr.
