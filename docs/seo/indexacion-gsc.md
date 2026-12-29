@@ -12,18 +12,18 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 94  📨 ENVIADA 28/12/2026
+## Tanda 94  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.hispanac2.com/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-06 · 360 impr.
-- [ ] https://www.hispanac2.com/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-25 · 323 impr.
-- [ ] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-13 · 216 impr.
-- [ ] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-11 · 157 impr.
-- [ ] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 122 impr.
-- [ ] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-18 · 114 impr.
-- [ ] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 84 impr.
-- [ ] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-12-12 · 84 impr.
-- [ ] https://www.hispanac2.com/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-18 · indexada · pedida 2026-10-18 · 52 impr.
-- [ ] https://www.hispanac2.com/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-21 · indexada · pedida 2026-10-19 · 20 impr.
+- [x] https://www.hispanac2.com/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-06 · 360 impr.
+- [x] https://www.hispanac2.com/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-25 · 323 impr.
+- [x] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-13 · 216 impr.
+- [x] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-11 · 157 impr.
+- [x] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 122 impr.
+- [x] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-18 · 114 impr.
+- [x] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 84 impr.
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-12-12 · 84 impr.
+- [x] https://www.hispanac2.com/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-18 · indexada · pedida 2026-10-18 · 52 impr.
+- [x] https://www.hispanac2.com/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-21 · indexada · pedida 2026-10-19 · 20 impr.
 
 ## Tanda 98
 
