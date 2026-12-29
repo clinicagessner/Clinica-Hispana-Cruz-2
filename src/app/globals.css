@@ -5,14 +5,27 @@
 @custom-variant dark (&:is(.dark *));
 
 /* Letra provisional mientras cargan Montserrat y Source Sans 3 (src/fonts). Arial con las
-   medidas que ponía next/font/google, para que el texto no salte al llegar la fuente. */
+   medidas que ponía next/font/google, para que el texto no salte al llegar la fuente.
+   Montserrat lleva además una versión para los títulos en negrita, que pide Arial Bold por
+   su nombre: con local("Arial"), Chrome usa la normal y Safari la negrita, más ancha. */
 @font-face {
   font-family: "Montserrat Fallback";
+  font-weight: 400;
   src: local("Arial");
   ascent-override: 85.79%;
   descent-override: 22.25%;
   line-gap-override: 0%;
   size-adjust: 112.83%;
+}
+
+@font-face {
+  font-family: "Montserrat Fallback";
+  font-weight: 700;
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  ascent-override: 89.21%;
+  descent-override: 23.13%;
+  line-gap-override: 0%;
+  size-adjust: 108.51%;
 }
 
 @font-face {
