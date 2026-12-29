@@ -14,9 +14,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 29/12/2026
 
+- [ ] https://www.hispanac2.com/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
+- [ ] https://www.hispanac2.com/en/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
 - [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
-
 ## Tanda 100
 
 - [ ] https://www.hispanac2.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 1958 impr.
