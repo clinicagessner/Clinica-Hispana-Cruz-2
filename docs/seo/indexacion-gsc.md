@@ -6,9 +6,9 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-28; URL Inspection API, datos de hoy 2026-12-28):** 106 de 110 URLs del sitemap indexadas · 4 sin indexar (3 descubierta sin indexar · 1 rastreada sin indexar).
+**Estado (actualizado 2026-12-29; URL Inspection API, datos de hoy 2026-12-29):** 106 de 110 URLs del sitemap indexadas · 4 sin indexar (2 desconocida · 1 rastreada sin indexar · 1 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 37 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 29 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
@@ -17,57 +17,43 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
 - [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
 
-## Tanda 94  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+## Tanda 100
 
-- [x] https://www.hispanac2.com/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-06 · 360 impr.
-- [x] https://www.hispanac2.com/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-25 · 323 impr.
-- [x] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-13 · 216 impr.
-- [x] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-11 · 157 impr.
-- [x] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 122 impr.
-- [x] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-18 · 114 impr.
-- [x] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 84 impr.
-- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-12-12 · 84 impr.
-- [x] https://www.hispanac2.com/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-18 · indexada · pedida 2026-10-18 · 52 impr.
-- [x] https://www.hispanac2.com/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-21 · indexada · pedida 2026-10-19 · 20 impr.
+- [ ] https://www.hispanac2.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 1958 impr.
+- [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-13 · 68 impr.
+- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-29 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 3673 impr.
+- [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 240 impr.
+- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 221 impr.
+- [ ] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-07 · indexada · pedida 2026-10-19 · 190 impr.
+- [ ] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-05 · indexada · pedida 2026-11-04 · 180 impr.
+- [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · 153 impr.
+- [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 150 impr.
+- [ ] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · pedida 2026-11-08 · 129 impr.
 
-## Tanda 98
+## Tanda 101
 
-- [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-13 · 301 impr.
+- [ ] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · 92 impr.
+- [ ] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-25 · 64 impr.
+- [ ] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 62 impr.
+- [ ] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 50 impr.
+- [ ] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 49 impr.
+- [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 31 impr.
+- [ ] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 21 impr.
+- [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 9 impr.
+- [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 6 impr.
+- [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 2 impr.
 
-## Tanda 95
+## Tanda 102
 
-- [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 522 impr.
-- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 503 impr.
-- [ ] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-07 · indexada · pedida 2026-10-19 · 485 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 420 impr.
-- [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · 354 impr.
-- [ ] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-05 · indexada · pedida 2026-11-04 · 280 impr.
-- [ ] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · 223 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · pedida 2026-11-08 · 161 impr.
-- [ ] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-25 · 161 impr.
-
-## Tanda 96
-
-- [ ] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 113 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 79 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 70 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 54 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 49 impr.
-- [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 21 impr.
-- [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 11 impr.
-- [ ] https://www.hispanac2.com/en/blog/salud-hombre-houston-chequeos-preventivos  — cambiada 2026-10-04 · rastreada 2026-09-24 · indexada · 10 impr.
-- [ ] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 6 impr.
-- [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 5 impr.
-
-## Tanda 97
-
-- [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 4 impr.
-- [ ] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 1 impr.
-- [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 1 impr.
+- [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · desconocida · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
 - [ ] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · desconocida · 0 impr.
 
 ## Historial (tandas pedidas)
 
@@ -385,3 +371,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · pedida 2026-10-19 · 628 impr.
 - [x] https://www.hispanac2.com/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-11-04 · 543 impr.
 - [x] https://www.hispanac2.com/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-13 · 482 impr.
+
+## Tanda 94  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
+
+- [x] https://www.hispanac2.com/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-20 · indexada · pedida 2026-10-06 · 360 impr.
+- [x] https://www.hispanac2.com/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-12-22 · indexada · pedida 2026-10-25 · 323 impr.
+- [x] https://www.hispanac2.com/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-12-09 · indexada · pedida 2026-10-13 · 216 impr.
+- [x] https://www.hispanac2.com/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · pedida 2026-10-11 · 157 impr.
+- [x] https://www.hispanac2.com/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 122 impr.
+- [x] https://www.hispanac2.com/servicios/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-12-24 · indexada · pedida 2026-10-18 · 114 impr.
+- [x] https://www.hispanac2.com/servicios/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 84 impr.
+- [x] https://www.hispanac2.com/servicios/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-13 · indexada · pedida 2026-12-12 · 84 impr.
+- [x] https://www.hispanac2.com/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-18 · indexada · pedida 2026-10-18 · 52 impr.
+- [x] https://www.hispanac2.com/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-21 · indexada · pedida 2026-10-19 · 20 impr.
