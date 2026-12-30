@@ -6,27 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-29; URL Inspection API, datos de hoy 2026-12-29):** 106 de 110 URLs del sitemap indexadas · 4 sin indexar (2 desconocida · 1 rastreada sin indexar · 1 descubierta sin indexar).
+**Estado (actualizado 2026-12-30; URL Inspection API, datos ANTIGUOS del 2026-12-29: antiguos (2026-12-29): --sin-fetch):** 106 de 112 URLs del sitemap indexadas · 6 sin indexar (2 desconocida · 2 sin datos · 1 rastreada sin indexar · 1 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 29 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 29/12/2026
+## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 30/12/2026
 
 - [ ] https://www.hispanac2.com/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.hispanac2.com/en/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
 - [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
 - [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
-## Tanda 100
-
 - [ ] https://www.hispanac2.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 1958 impr.
-- [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-13 · 68 impr.
 - [ ] https://www.hispanac2.com/en  — cambiada 2026-12-29 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 3673 impr.
 - [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 240 impr.
 - [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 221 impr.
 - [ ] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-07 · indexada · pedida 2026-10-19 · 190 impr.
 - [ ] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-05 · indexada · pedida 2026-11-04 · 180 impr.
+
+## Tanda 100
+
+- [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-13 · 68 impr.
 - [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · 153 impr.
 - [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 150 impr.
 - [ ] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · pedida 2026-11-08 · 129 impr.
