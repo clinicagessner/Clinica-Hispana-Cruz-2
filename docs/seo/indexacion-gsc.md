@@ -12,18 +12,18 @@ Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 30/12/2026
+## Tanda 99 — cambios del 2026-12-29 (aviso de I-693 pausado en el listado de servicios)  📨 ENVIADA 30/12/2026  ✅ PEDIDA 30/12/2026
 
-- [ ] https://www.hispanac2.com/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
-- [ ] https://www.hispanac2.com/en/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
-- [ ] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
-- [ ] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
-- [ ] https://www.hispanac2.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 1958 impr.
-- [ ] https://www.hispanac2.com/en  — cambiada 2026-12-29 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 3673 impr.
-- [ ] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 240 impr.
-- [ ] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 221 impr.
-- [ ] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-07 · indexada · pedida 2026-10-19 · 190 impr.
-- [ ] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-05 · indexada · pedida 2026-11-04 · 180 impr.
+- [x] https://www.hispanac2.com/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
+- [x] https://www.hispanac2.com/en/blog/culebrilla-herpes-zoster-ardor-ampollas-un-lado  — post nuevo 2026-12-29 (blog semanal)
+- [x] https://www.hispanac2.com/servicios  — cambiada 2026-12-29
+- [x] https://www.hispanac2.com/en/servicios  — cambiada 2026-12-29
+- [x] https://www.hispanac2.com  — cambiada 2026-12-29 · rastreada 2026-12-28 · indexada · pedida 2026-12-27 · 1958 impr.
+- [x] https://www.hispanac2.com/en  — cambiada 2026-12-29 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 3673 impr.
+- [x] https://www.hispanac2.com/en/servicios/ginecologia  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 240 impr.
+- [x] https://www.hispanac2.com/en/servicios/infecciones-urinarias  — cambiada 2026-12-25 · rastreada 2026-12-08 · indexada · pedida 2026-12-08 · 221 impr.
+- [x] https://www.hispanac2.com/en/servicios/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-11-07 · indexada · pedida 2026-10-19 · 190 impr.
+- [x] https://www.hispanac2.com/en/servicios/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-11-05 · indexada · pedida 2026-11-04 · 180 impr.
 
 ## Tanda 100
 
