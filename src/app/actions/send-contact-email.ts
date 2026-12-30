@@ -20,7 +20,10 @@ export async function sendContactEmail(data: ContactFormData) {
     SERVICES.find((s) => s.id === servicio)?.title || servicio;
 
   try {
-    await resend.emails.send({
+    // Resend no lanza cuando rechaza un envío (clave ausente, dominio sin
+    // verificar): devuelve `{ data: null, error }`. Sin mirar `error`, la
+    // persona veía "mensaje enviado" y el correo no llegaba a nadie.
+    const { error: sendError } = await resend.emails.send({
       // Dominio raíz (sin www): debe coincidir con el dominio verificado en Resend
       from: `Formulario Web <noreply@${new URL(SITE_CONFIG.baseUrl).hostname.replace(/^www\./, "")}>`,
       to: [CONTACT_INFO.email],
@@ -96,6 +99,16 @@ export async function sendContactEmail(data: ContactFormData) {
         </html>
       `,
     });
+
+    if (sendError) {
+      // Solo el nombre y el mensaje del error: nunca los datos de la persona.
+      console.error(
+        "Resend rechazó el envío:",
+        sendError.name,
+        sendError.message
+      );
+      return { success: false, error: "Error al enviar el correo" };
+    }
 
     return { success: true };
   } catch (error) {
