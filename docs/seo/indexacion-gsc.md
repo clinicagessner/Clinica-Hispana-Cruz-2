@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-13).
 <!-- /tandas:auto -->
 
-## Tanda 100  📨 ENVIADA 31/12/2026
+## Tanda 100  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · 153 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 150 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · pedida 2026-11-08 · 129 impr.
-- [ ] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · 92 impr.
-- [ ] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-25 · 64 impr.
-- [ ] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 62 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 50 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 49 impr.
-- [ ] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 31 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 21 impr.
+- [x] https://www.hispanac2.com/en/servicios/alergias  — cambiada 2026-12-25 · rastreada 2026-10-22 · indexada · 153 impr.
+- [x] https://www.hispanac2.com/en/servicios/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 150 impr.
+- [x] https://www.hispanac2.com/en/servicios/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · pedida 2026-11-08 · 129 impr.
+- [x] https://www.hispanac2.com/en/servicios/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-11-19 · indexada · 92 impr.
+- [x] https://www.hispanac2.com/en/servicios/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-10-25 · 64 impr.
+- [x] https://www.hispanac2.com/en/servicios/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 62 impr.
+- [x] https://www.hispanac2.com/en/servicios/examen-dot  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 50 impr.
+- [x] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 49 impr.
+- [x] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 31 impr.
+- [x] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 21 impr.
 
 ## Tanda 103
 
