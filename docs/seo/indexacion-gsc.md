@@ -13,18 +13,23 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-13).
 <!-- /tandas:auto -->
 
-## Tanda 101  📨 ENVIADA 01/01/2027
+## Tanda 104 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
 
-- [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 9 impr.
-- [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 1 impr.
-- [ ] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · desconocida · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 0 impr.
-- [ ] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2027-01-02
+- [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2027-01-02
+
+## Tanda 101  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 9 impr.
+- [x] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 1 impr.
+- [x] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · desconocida · 0 impr.
 
 ## Tanda 103
 
