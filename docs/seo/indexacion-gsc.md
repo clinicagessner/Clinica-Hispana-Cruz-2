@@ -6,32 +6,19 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.hispanac2.com/`, cuenta **clinicahcruz2@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2027-01-01; URL Inspection API, datos ANTIGUOS del 2026-12-29: antiguos (2026-12-29): --sin-fetch):** 106 de 112 URLs del sitemap indexadas · 6 sin indexar (2 desconocida · 2 sin datos · 1 rastreada sin indexar · 1 descubierta sin indexar).
+**Estado (actualizado 2027-01-02; URL Inspection API, datos ANTIGUOS del 2026-12-29: antiguos (2026-12-29): --sin-fetch):** 106 de 112 URLs del sitemap indexadas · 6 sin indexar (2 desconocida · 2 sin datos · 1 rastreada sin indexar · 1 descubierta sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 13 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 3 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-13).
+6 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-13).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
+## Tanda 104 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)  📨 ENVIADA 02/01/2027
 
 - [ ] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2027-01-02
 - [ ] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2027-01-02
 
-## Tanda 101  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
-
-- [x] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 9 impr.
-- [x] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 1 impr.
-- [x] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · desconocida · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 0 impr.
-- [x] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · desconocida · 0 impr.
-
-## Tanda 103
+## Tanda 105
 
 - [ ] https://www.hispanac2.com/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-12-25 · indexada · pedida 2026-10-13 · 68 impr.
 - [ ] https://www.hispanac2.com/en/blog/control-diabetes-houston-guia-pacientes  — cambiada 2026-10-04 · rastreada 2026-09-25 · indexada · 6 impr.
@@ -392,3 +379,16 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [x] https://www.hispanac2.com/en/servicios/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-12-04 · 49 impr.
 - [x] https://www.hispanac2.com/en/servicios/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 31 impr.
 - [x] https://www.hispanac2.com/en/servicios/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 21 impr.
+
+## Tanda 101  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
+
+- [x] https://www.hispanac2.com/en/servicios/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-10-19 · indexada · 9 impr.
+- [x] https://www.hispanac2.com/en/servicios/vacunas  — cambiada 2026-12-25 · rastreada 2026-11-23 · indexada · 1 impr.
+- [x] https://www.hispanac2.com/en/servicios/anticonceptivos  — cambiada 2026-12-25 · desconocida · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/enfermedades-transmision-sexual  — cambiada 2026-12-25 · rastreada 2026-10-20 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/extraccion-implantes  — cambiada 2026-12-25 · rastreada 2026-07-16 · rastreada sin indexar · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-09 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/tiroides  — cambiada 2026-12-25 · rastreada 2026-11-10 · indexada · 0 impr.
+- [x] https://www.hispanac2.com/en/servicios/ultrasonido  — cambiada 2026-12-25 · desconocida · 0 impr.
